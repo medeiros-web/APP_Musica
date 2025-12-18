@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Violão Toca Fácil",
+  "description": "Gere cifras personalizadas adaptadas aos acordes que você sabe tocar. Ideal para iniciantes e intermediários.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
